@@ -52,9 +52,7 @@ temperatura_stanza3 = float(input("Inserire la temperatura della stanza 3: "))
 numero_ore = int(input("Inserire il numero di ore di funzionamento: "))
 
 # - calcolare temperatura_media e mandarla in output
-temperatura_media = (temperatura_stanza1
-                     + temperatura_stanza2
-                     + temperatura_stanza3) / 3
+temperatura_media = (temperatura_stanza1 + temperatura_stanza2 + temperatura_stanza3) / 3
 print(f"La temperatura media è {temperatura_media:.2f} °C")
 
 # - se temperatura_media < temperatura_limite allora

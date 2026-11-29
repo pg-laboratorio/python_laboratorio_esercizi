@@ -28,6 +28,9 @@ parola = parola[0:5]
 # ripetere la substring per 3 volte
 parola = parola * 3
 # sostituire le lettere
-parola = parola.replace("e", "&")
+parola = parola.replace("e","&")
 # mandare in output la parola modificata
 print(f"La parola modificata è {parola}")
+
+
+

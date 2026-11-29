@@ -24,5 +24,4 @@ voti = {"Luca": 8, "Sara": 9, "Marco": 6}
 print(voto_studente(voti, "Luca"))   # 8
 print(voto_studente(voti, "Sara"))   # 9
 print(voto_studente(voti, "Elena"))  # studente non trovato
-# studente non trovato (attenzione: maiuscole!)
-print(voto_studente(voti, "marco"))
+print(voto_studente(voti, "marco"))  # studente non trovato (attenzione: maiuscole!)

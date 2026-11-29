@@ -2,8 +2,7 @@
 PROGETTO
 CONSEGNA:
 Un amministratore di sistema sta configurando un accesso sicuro.
-Solo gli utenti con un livello di sicurezza superiore a 5 possono accedere al
-server critico.
+Solo gli utenti con un livello di sicurezza superiore a 5 possono accedere al server critico.
 Il programma chiede il livello dell'utente e decide se concedere l'accesso.
 
 DATI INPUT:

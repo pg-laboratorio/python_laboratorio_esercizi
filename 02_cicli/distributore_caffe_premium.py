@@ -2,8 +2,7 @@
 PROGETTO
 CONSEGNA
 Un distributore automatico ha una capacità massima di 50 caffè.
-I clienti arrivano uno alla volta e inseriscono il numero di caffè che
-desiderano acquistare. Caffè Standard (0,60 €)Caffè Premium (1,00 €)
+I clienti arrivano uno alla volta e inseriscono il numero di caffè che desiderano acquistare. Caffè Standard (0,60 €)Caffè Premium (1,00 €)
 
 DATI INPUT
 -Chiedere all'utente quale caffe vuol acquistare (scelta)
@@ -36,14 +35,14 @@ PASSAGGI
 spengo il sistema per mancanza di caffe
 """
 
-# Imposto la cpienza della macchinetta a 50 caffe
+#Imposto la cpienza della macchinetta a 50 caffe
 caffe_restanti = 50
 
-# Imposto la costante del prezzo dei caffe
+#Imposto la costante del prezzo dei caffe
 PREZZO_CAFFE_S = 0.60
 PREZZO_CAFFE_P = 1
 
-# Avvio il ciclo while per verificare che ci siano caffe nella macchinetta
+#Avvio il ciclo while per verificare che ci siano caffe nella macchinetta
 while caffe_restanti > 0:
     print("Scelta caffe: 1-standard, 2-premium")
     # chiedo all'utente quale caffe vuole
@@ -55,25 +54,37 @@ while caffe_restanti > 0:
         prezzo_caffe = PREZZO_CAFFE_P
     else:
         print("Scelta non accettata, riprova")
-        # NB: questa istruzione ci permette di saltare il restante codice
-        # del ciclo while e passare al giro successivo
-        continue
+        continue #NB: questa istruzione ci permette di saltare il restante codice del ciclo while e passare al giro successivo
 
-    # chiedo all'utente quanti caffe vuole
+    #chiedo all'utente quanti caffe vuole
     caffe_richiesti = int(input("Quanti caffe vuoi acquistare: "))
-    # Se caffe_richiesti <= caffe_restanti:
+    #Se caffe_richiesti <= caffe_restanti:
     if caffe_richiesti <= caffe_restanti:
-        # calcolo il costo totale dei caffe
+        #calcolo il costo totale dei caffe
         costo_totale = prezzo_caffe * caffe_richiesti
-        # stampo il costo totale
+        #stampo il costo totale
         print(f"Il totale da pagare è:{costo_totale} €")
-        # calcolo i caffe restanti
+        #calcolo i caffe restanti
         caffe_restanti = caffe_restanti - caffe_richiesti
-        # stampo i caffe restanti
+        #stampo i caffe restanti
         print(f"i caffe restanti nella macchinetta sono:{caffe_restanti}")
     else:
-        # errore, troppa richiesta di caffe
-        print(
-            f"Troppi caffe richiesti, i caffe restanti sono:{caffe_restanti}")
-# spengo il sistema per mancanza di caffe
-print("Spegnimento del sistema, caffe esuriti")
+        #errore, troppa richiesta di caffe
+        print(f"Troppi caffe richiesti, i caffe restanti sono:{caffe_restanti}")
+#spengo il sistema per mancanza di caffe
+print(f"Spegnimento del sistema, caffe esuriti")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

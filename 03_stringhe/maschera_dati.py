@@ -9,8 +9,7 @@ obbiettivo:
 - mascherare il numero di telefono o della carta di credito dell'utente
 
 dati input:
-- chiedo all'utente il numero della carta di credito o numero di telefono
-  (numero)
+- chiedo all'utente il numero della carta di credito o numero di telefono (numero)
 
 dati output:
 - stampare il numero mascherato (numero_mascherato)
@@ -18,8 +17,7 @@ dati output:
 passaggi:
 - chiedere all'utente il numero di telefono o della carta di credito (numero)
 
-- contare i numeri dati dall'utente tranne gli ultimi 4 len(numero-4)
-  (parte_mascherata)
+- contare i numeri dati dall'utente tranne gli ultimi 4 len(numero-4) (parte_mascherata)
 
 - contare i numeri visibili (parte_visibile)
 
@@ -30,11 +28,10 @@ passaggi:
 """
 # chiedere all'utente il numero di telefono o della carta di credito (numero)
 numero = input("qual'è il tuo numero: ")
-# contare i numeri dati dall'utente tranne gli ultimi 4 len(numero-4)
-# (parte_mascherata)
+# contare i numeri dati dall'utente tranne gli ultimi 4 len(numero-4) (parte_mascherata)
 parte_mascherata = '*' * (len(numero) - 4)
 # contare i numeri visibili (parte_visibile)
-parte_visibile = numero[-4:]
+parte_visibile = numero [-4:]
 # metto insieme i due numeri
 parte_completa = parte_mascherata + parte_visibile
 # stampo il numero mascherato

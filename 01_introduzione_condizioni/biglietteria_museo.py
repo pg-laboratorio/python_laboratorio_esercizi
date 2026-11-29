@@ -1,8 +1,7 @@
 """
 PROGETTO
 CONSEGNA:
-Il sistema gestionale del museo d'arte contemporanea della nostra città ha
-bisogno di aiuto.
+Il sistema gestionale del museo d'arte contemporanea della nostra città ha bisogno di aiuto.
 Gli serve un programma che, dato il numero di persone del gruppo che svolge la
 visita, calcoli in automatico il prezzo complessivo.
 Considera che il prezzo di un biglietto è un fisso di 10€.

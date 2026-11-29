@@ -4,7 +4,6 @@ Autore: @vostro_nickname
 """
 import random
 
-
 def lancia_dado():
     """
     Genera un numero casulae tra 1 e 6 (simula un dado a sei facce)
@@ -12,7 +11,6 @@ def lancia_dado():
     """
     numero_dado = random.randint(1, 6)
     return numero_dado
-
 
 def mostra_menu():
     """ Mostra le opzioni disponibili"""
@@ -30,7 +28,7 @@ def simulatore_dadi():
         mostra_menu()
         comando = input("Cosa vuoi fare? ").lower()
 
-        # interruzione programma
+        #interruzione programma
         if comando == 'q':
             print("\nChiusura in corso... Arrivederci!")
             break
