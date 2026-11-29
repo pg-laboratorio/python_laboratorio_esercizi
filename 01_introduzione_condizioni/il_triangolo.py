@@ -14,7 +14,8 @@ DATI OUTPUT:
 
 PASSAGGI RISOLUTIVI:
 - chiedo all'utente le tre lunghezze
-- se lato_a < lato_b + lato_c E lato_b < lato_a + lato_c E lato_c < lato_a + lato_b
+- se lato_a < lato_b + lato_c E lato_b < lato_a + lato_c E lato_c < lato_a +
+  lato_b
     stampo "Sì"
 - altrimenti
     stampo "No"
@@ -28,7 +29,9 @@ lato_b = float(input("Inserisci la lunghezza del 2° lato: "))
 lato_c = float(input("Inserisci la lunghezza del 3° lato: "))
 
 # - se tutte e tre le condizioni sono vere stampo "Sì"
-if lato_a < lato_b + lato_c and lato_b < lato_a + lato_c and lato_c < lato_a + lato_b:
+if (lato_a < lato_b + lato_c
+        and lato_b < lato_a + lato_c
+        and lato_c < lato_a + lato_b):
     print("Sì")
 # - altrimenti stampo "No"
 else:

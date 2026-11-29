@@ -20,17 +20,12 @@ PASSAGGI:
 - Mando in output la nuova password
 """
 # Chiedo all'utente la parola preferita
-password = input("Inserisci la tua parola preferita: ") #alberi
+password = input("Inserisci la tua parola preferita: ")  # alberi
 
 # Chiedo all'utente la parola preferita
-passwrod = password.replace("a","@") #alberi -> @lberi
-password = password.replace("i","!") #@lberi -> @lber!
-password = password.replace("e","&") #@lber! -> @lb&r!
+passwrod = password.replace("a", "@")  # alberi -> @lberi
+password = password.replace("i", "!")  # @lberi -> @lber!
+password = password.replace("e", "&")  # @lber! -> @lb&r!
 
 # Mando in output la nuova password
-print(password) #@lb&r!
-
-
-
-
-
+print(password)  # @lb&r!

@@ -22,5 +22,5 @@ def converti_intero(s):
 # --- Test ---
 print(converti_intero("42"))    # 42
 print(converti_intero("ciao"))  # errore + 0
-print(converti_intero("3.14")) # errore + 0
+print(converti_intero("3.14"))  # errore + 0
 print(converti_intero("-7"))    # -7

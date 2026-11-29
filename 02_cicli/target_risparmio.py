@@ -1,15 +1,37 @@
 '''
 CONSEGNA
-L'obiettivo è sviluppare un'applicazione che funga da assistente al risparmio personalizzato.
-Il software deve inizialmente permettere all'utente di definire un traguardo economico (ad esempio, il costo di un nuovo computer).
-Una volta stabilito il target, il programma entrerà in un ciclo iterativo in cui richiederà all'utente di inserire l'importo dei singoli versamenti quotidiani. Per garantire l'integrità dei dati, il sistema deve implementare una validazione: se viene inserito un valore negativo, l'operazione deve essere annullata con un messaggio d'errore ("Non puoi prelevare, solo depositare!"). Dopo ogni deposito valido, il programma deve fornire un feedback immediato, visualizzando il totale accumulato e la cifra esatta ancora mancante per completare l'obiettivo. Il processo si conclude solo quando la somma versata raggiunge o supera la soglia prefissata; in quel momento, il programma mostrerà un messaggio di congratulazioni, indicando anche l'eventuale eccedenza (avanzo) rispetto al traguardo iniziale.
+L'obiettivo è sviluppare un'applicazione che funga da assistente al risparmio
+personalizzato.
+Il software deve inizialmente permettere all'utente di definire un traguardo
+economico (ad esempio, il costo di un nuovo computer).
+Una volta stabilito il target, il programma entrerà in un ciclo iterativo in
+cui richiederà all'utente di inserire l'importo dei singoli versamenti
+quotidiani. Per garantire l'integrità dei dati, il sistema deve implementare
+una validazione: se viene inserito un valore negativo, l'operazione deve essere
+annullata con un messaggio d'errore ("Non puoi prelevare, solo depositare!").
+Dopo ogni deposito valido, il programma deve fornire un feedback immediato,
+visualizzando il totale accumulato e la cifra esatta ancora mancante per
+completare l'obiettivo. Il processo si conclude solo quando la somma versata
+raggiunge o supera la soglia prefissata; in quel momento, il programma mostrerà
+un messaggio di congratulazioni, indicando anche l'eventuale eccedenza (avanzo)
+rispetto al traguardo iniziale.
 
 PROGETTO:
-Obiettivo: Creare un programma che aiuti l'utente a risparmiare una somma specifica per un obiettivo (es. un nuovo computer), accumulando versamenti finché il target non viene raggiunto.
-Requisiti:Impostazione Obiettivo: All'inizio, l'utente inserisce la cifra totale che vuole risparmiare (es. 500€).Ciclo di Versamento: Il programma chiede ripetutamente all'utente quanto vuole depositare oggi.Validazione: * Se l'utente inserisce una cifra negativa, il programma deve mostrare un errore ("Non puoi prelevare, solo depositare!") e non aggiungere nulla al totale.Aggiornamento in tempo reale: Dopo ogni deposito valido, il programma deve dire:
+Obiettivo: Creare un programma che aiuti l'utente a risparmiare una somma
+specifica per un obiettivo (es. un nuovo computer), accumulando versamenti
+finché il target non viene raggiunto.
+Requisiti:Impostazione Obiettivo: All'inizio, l'utente inserisce la cifra
+totale che vuole risparmiare (es. 500€).Ciclo di Versamento: Il programma
+chiede ripetutamente all'utente quanto vuole depositare oggi.Validazione: * Se
+l'utente inserisce una cifra negativa, il programma deve mostrare un errore
+("Non puoi prelevare, solo depositare!") e non aggiungere nulla al
+totale.Aggiornamento in tempo reale: Dopo ogni deposito valido, il programma
+deve dire:
 Quanto è stato risparmiato finora.
 Quanto manca esattamente per raggiungere l'obiettivo.
-Conclusione: Il ciclo termina quando la somma accumulata è uguale o superiore all'obiettivo iniziale. A quel punto, il programma deve congratularsi e mostrare l'eventuale "avanzo" rispetto al target.
+Conclusione: Il ciclo termina quando la somma accumulata è uguale o superiore
+all'obiettivo iniziale. A quel punto, il programma deve congratularsi e
+mostrare l'eventuale "avanzo" rispetto al target.
 
 
 
@@ -62,18 +84,9 @@ while importo_totale < importo_budget:
 
     else:
         importo_eccedente = importo_totale - importo_budget
-        print(f"Complimenti, hai raggiunto il budget! L'importo eccedente è: {importo_eccedente:.2f} ")
-
+        print("Complimenti, hai raggiunto il budget! "
+              f"L'importo eccedente è: {importo_eccedente:.2f} ")
 
     print(f"L'importo totale: {importo_totale:.2f} ")
 
 print("Grazie per aver utilizzato il nostro servizio!")
-
-
-
-
-
-
-
-
-

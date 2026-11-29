@@ -5,7 +5,8 @@ def mostra_rubrica(rubrica):
     Stampa a schermo tutti i contatti presenti nel dizionario.
 
     Args:
-        rubrica (dict): Il dizionario contenente i contatti (Chiave: Nome, Valore: Numero).
+        rubrica (dict): Il dizionario contenente i contatti (Chiave: Nome,
+        Valore: Numero).
 
     Returns:
         None: La funzione esegue solo stampe a schermo.
@@ -50,7 +51,8 @@ def cerca_contatto(rubrica, nome):
     Returns:
         None: Stampa il risultato direttamente a video.
     """
-    # Usiamo l'operatore 'in' per verificare se la CHIAVE esiste nel dizionario.
+    # Usiamo l'operatore 'in' per verificare se la CHIAVE esiste nel
+    # dizionario.
     # Questo controllo evita il temuto errore 'KeyError' se il nome non esiste!
     if nome in rubrica:
         print(f"Contatto Trovato -> {nome}: {rubrica[nome]}")
@@ -124,19 +126,23 @@ def app_rubrica():
             print(" Opzione non valida! Inserisci un numero da 1 a 4.")
 
 
-
 # AVVIO DEL PROGRAMMA
 if __name__ == "__main__":
     app_rubrica()
 
 
-
 """
 Note:
-L'operatore in controlla le CHIAVI, non i valori: Quando scriviamo if nome in rubrica, Python va a cercare solo tra i nomi (le chiavi). Non guarda i numeri di telefono.
+L'operatore in controlla le CHIAVI, non i valori: Quando scriviamo if nome in
+rubrica, Python va a cercare solo tra i nomi (le chiavi). Non guarda i numeri
+di telefono.
 
-Niente duplicati per le chiavi: Se usi aggiungi_o_aggiorna_contatto inserendo un nome già esistente (es. "Alice") ma con un numero nuovo, il vecchio numero verrà sovrascritto. Non avrai mai due chiavi "Alice" identiche.
+Niente duplicati per le chiavi: Se usi aggiungi_o_aggiorna_contatto inserendo
+un nome già esistente (es. "Alice") ma con un numero nuovo, il vecchio numero
+verrà sovrascritto. Non avrai mai due chiavi "Alice" identiche.
 
-Il metodo .items(): È il modo più elegante per ciclare nei dizionari perché estrae una coppia alla volta, spacchettandola direttamente in due variabili separate (nel nostro caso nome e numero).
+Il metodo .items(): È il modo più elegante per ciclare nei dizionari perché
+estrae una coppia alla volta, spacchettandola direttamente in due variabili
+separate (nel nostro caso nome e numero).
 
 """

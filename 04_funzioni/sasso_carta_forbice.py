@@ -4,6 +4,7 @@ Autore: @nickname
 """
 import random
 
+
 def genera_mossa_computer():
     """
     Genera la mossa del computer
@@ -17,6 +18,7 @@ def genera_mossa_computer():
     else:
         return "forbice"
 
+
 def mostra_menu():
     """ Mostra le opzioni disponibili"""
     print("\n")
@@ -27,6 +29,7 @@ def mostra_menu():
     print("-forbice")
     print("-q : chiudere il programma")
     print("\n")
+
 
 def determina_vincitore(giocatore, computer):
     """
@@ -40,11 +43,14 @@ def determina_vincitore(giocatore, computer):
     if giocatore == computer:
         return "Pareggio"
 
-    elif (giocatore == "forbice" and computer == "carta") or (giocatore == "sasso" and computer == "forbice") or (giocatore == "carta" and computer == "sasso"):
+    elif ((giocatore == "forbice" and computer == "carta")
+          or (giocatore == "sasso" and computer == "forbice")
+          or (giocatore == "carta" and computer == "sasso")):
         return "Vittoria"
 
     else:
         return "Sconfitta"
+
 
 def gioco_sasso_carta_forbice():
     """
@@ -53,26 +59,27 @@ def gioco_sasso_carta_forbice():
     while True:
         mostra_menu()
 
-        #Gestione input utente
+        # Gestione input utente
         scelta_utente = input("Iserisci la tua mossa: ").lower()
 
-        #Condizione chiusura programma
+        # Condizione chiusura programma
         if scelta_utente == 'q':
             print("\nChiusura in corso... Arrivederci!")
             break
 
-        #Validazione input utente
-        if scelta_utente != "sasso" and scelta_utente != "carta" and scelta_utente != "forbice":
+        # Validazione input utente
+        if (scelta_utente != "sasso" and scelta_utente != "carta"
+                and scelta_utente != "forbice"):
             print("Mossa non valida!")
             continue
 
-        #Generazione mossa computer
+        # Generazione mossa computer
         mossa_computer = genera_mossa_computer()
 
         print(f"Tu hai scelto: {scelta_utente}")
         print(f"Il computer ha scelto: {mossa_computer}")
 
-        #Calcolo risultato finale
+        # Calcolo risultato finale
         risultato = determina_vincitore(scelta_utente, mossa_computer)
         print(f"Il risultato è: {risultato}")
 
@@ -80,9 +87,3 @@ def gioco_sasso_carta_forbice():
 # Avvio effettivo del programma
 if __name__ == "__main__":
     gioco_sasso_carta_forbice()
-
-
-
-
-
-

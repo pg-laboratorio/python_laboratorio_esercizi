@@ -1,7 +1,8 @@
 """
 Scrivi un programma che chieda all'utente una parola
 o una frase e poi chieda di inserire una singola lettera
-Il programma deve contare quante volte quella specifica lettera compare nella parola/frase
+Il programma deve contare quante volte quella specifica lettera compare nella
+parola/frase
 (ignorando la differenza tra maiuscole e minuscole)
 e stampare il risultato.
 PROGETTO
@@ -28,7 +29,7 @@ testo = input("Inserisci la frase o parola: ")
 lettera_da_contare = input("Inserisci la lettera da contare: ")
 
 # Trasformiamo il testo e la lettera in minuscolo
-testo = testo.lower() # nomevariabile.nomemetodo()
+testo = testo.lower()  # nomevariabile.nomemetodo()
 lettera_da_contare = lettera_da_contare.lower()
 
 # Ciclo per contare il numero di lettere
@@ -38,4 +39,3 @@ for i in testo:
 
 # Stampiamo il numero di lettere contate
 print(f"Il numero di lettere {lettera_da_contare} è: {numero_lettera}")
-

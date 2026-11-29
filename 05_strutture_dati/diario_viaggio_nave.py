@@ -3,10 +3,12 @@
 
 def mostra_rotta(diario_bordo):
     """
-    Mostra a schermo la rotta navale attuale e le coordinate immutabili di ogni tappa.
+    Mostra a schermo la rotta navale attuale e le coordinate immutabili di ogni
+    tappa.
 
     Args:
-        diario_bordo (list): Lista di tuple, dove ogni tupla contiene i dati della tappa.
+        diario_bordo (list): Lista di tuple, dove ogni tupla contiene i dati
+        della tappa.
 
     Returns:
         None: La funzione esegue solo stampe a schermo.
@@ -22,7 +24,8 @@ def mostra_rotta(diario_bordo):
             stato = tappa[2]
 
             # coordinate[0] è la Latitudine, coordinate[1] è la Longitudine
-            print(f"{nome_porto} ({coordinate[0]}°N, {coordinate[1]}°E) -> Stato: [{stato}]")
+            print(f"{nome_porto} ({coordinate[0]}°N, {coordinate[1]}°E) "
+                  f"-> Stato: [{stato}]")
     print("-----------------------------------------")
 
 
@@ -42,12 +45,14 @@ def aggiungi_tappa(diario_bordo, nome_porto, lat, lon):
     # Creiamo una tupla specifica per le coordinate GPS (Immutabile)
     coordinate_gps = (lat, lon)
 
-    # Creiamo la tupla della tappa intera, impostando lo stato iniziale a "Pianificata"
+    # Creiamo la tupla della tappa intera, impostando lo stato iniziale a
+    # "Pianificata"
     nuova_tappa = (nome_porto, coordinate_gps, "Pianificata")
 
     # Aggiungiamo la tappa alla rotta (la lista può crescere!)
     diario_bordo.append(nuova_tappa)
-    print(f"️ Tappa '{nome_porto}' inserita correttamente nelle carte nautiche.")
+    print(
+        f"️ Tappa '{nome_porto}' inserita correttamente nelle carte nautiche.")
 
 
 def naviga_a_tappa(diario_bordo, nome_porto):
@@ -65,7 +70,8 @@ def naviga_a_tappa(diario_bordo, nome_porto):
     """
     trovato = False
 
-    # Usiamo un ciclo basato sull'indice per poter sostituire l'elemento nella lista
+    # Usiamo un ciclo basato sull'indice per poter sostituire l'elemento nella
+    # lista
     for i in range(len(diario_bordo)):
         tappa_corrente = diario_bordo[i]
 
@@ -83,8 +89,8 @@ def naviga_a_tappa(diario_bordo, nome_porto):
             break
 
     if not trovato:
-        print(f"Il porto '{nome_porto}' non è presente nella rotta pianificata.")
-
+        print(
+            f"Il porto '{nome_porto}' non è presente nella rotta pianificata.")
 
 
 # FUNZIONI DI INTERFACCIA (MENU E APP)
@@ -132,7 +138,8 @@ def app_dirario_viaggio_nave():
             if porto != "" and latitudine != "" and longitudine != "":
                 aggiungi_tappa(rotta_nave, porto, latitudine, longitudine)
             else:
-                print("Coordinate o nome mancanti. Impossibile tracciare la rotta.")
+                print("Coordinate o nome mancanti. "
+                      "Impossibile tracciare la rotta.")
 
         elif scelta == "3":
             arrivo = input("In quale porto sei arrivato? ").strip()
@@ -145,7 +152,6 @@ def app_dirario_viaggio_nave():
             print("Comando sconosciuto. Timone fuori controllo!")
 
 
-
 # AVVIO DEL PROGRAMMA
-if __name__=="main":
+if __name__ == "main":
     app_dirario_viaggio_nave()

@@ -1,5 +1,6 @@
 """
-Scrivi un programma che: Chieda una frase all’utente. Conti quante vocali sono presenti. Stampi: "La frase contiene [X] vocali”.
+Scrivi un programma che: Chieda una frase all’utente. Conti quante vocali sono
+presenti. Stampi: "La frase contiene [X] vocali”.
 
 PROGETTO
 OBIETTIVO:
@@ -29,8 +30,3 @@ for i in frase:
         conteggio_vocali += 1
 # stampo conteggio_vocali
 print(f"Le vocali nella frase sono {conteggio_vocali}")
-
-
-
-
-
