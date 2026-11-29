@@ -2,7 +2,8 @@
 SIMULATORE BANCOMAT
 """
 
-def versa (importo, saldo_attuale):
+
+def versa(importo, saldo_attuale):
     """
     Aggiugere l'importo versato al saldo
     args: importo (float), saldo_attuale (float)
@@ -11,7 +12,8 @@ def versa (importo, saldo_attuale):
     nuovo_saldo = saldo_attuale + importo
     return nuovo_saldo
 
-def preleva (importo, saldo_attuale):
+
+def preleva(importo, saldo_attuale):
     """
     Sottrarre l'importo versato al saldo,
     verificano la disponibilità
@@ -19,7 +21,7 @@ def preleva (importo, saldo_attuale):
     return: nuovo_saldo (float)
     """
     if saldo_attuale < importo:
-        print ("Saldo insufficiente")
+        print("Saldo insufficiente")
         return saldo_attuale
     else:
         nuovo_saldo = saldo_attuale - importo
@@ -36,11 +38,12 @@ def mostra_menu():
     print("q : chiudere il programma")
     print("\n")
 
+
 def bancomat():
     """
     Gestione applicazione bancomat
     """
-    saldo = 0.0 #inizializzo il saldo
+    saldo = 0.0  # inizializzo il saldo
 
     while True:
         mostra_menu()
@@ -56,11 +59,13 @@ def bancomat():
         elif scelta == '2':
             importo_in = float(input("Inserisci l'importo da versare: "))
             if importo_in > 0:
-                # Sovrascrive il saldo vecchio con quello nuovo calcolato dalla funzione
+                # Sovrascrive il saldo vecchio con quello nuovo calcolato dalla
+                # funzione
                 saldo = versa(importo_in, saldo)
                 print(f"Versamento completato. Nuovo saldo: {saldo}€")
             else:
-                print("\n[ERRORE] L'importo da versare deve essere maggiore di zero.")
+                print("\n[ERRORE] L'importo da versare "
+                      "deve essere maggiore di zero.")
 
         elif scelta == '3':
             importo_out = float(input("Inserisci l'importo da prelevare: "))
@@ -69,14 +74,15 @@ def bancomat():
                 saldo = preleva(importo_out, saldo)
                 print(f"Prelievo completato. Nuovo saldo: {saldo}€")
             else:
-                print("\n[ERRORE] L'importo da prelevare deve essere maggiore di zero.")
+                print("\n[ERRORE] L'importo da prelevare "
+                      "deve essere maggiore di zero.")
 
         else:
-            print("\n[ERRORE] Scelta non valida! Inserisci un'opzione corretta.")
+            print("\n[ERRORE] Scelta non valida! "
+                  "Inserisci un'opzione corretta.")
             continue
+
 
 # Avvio effettivo del programma
 if __name__ == "__main__":
     bancomat()
-
-

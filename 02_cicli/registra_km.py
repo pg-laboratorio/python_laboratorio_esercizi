@@ -1,6 +1,7 @@
 '''
 CONSEGNA:
-Un programma per un allenamento di corsa. L'utente deve inserire quanti km ha corso.
+Un programma per un allenamento di corsa. L'utente deve inserire quanti km ha
+corso.
 Se inserisce un numero negativo (impossibile),
 il programma continua a chiederglielo finché non inserisce un numero positivo.
 

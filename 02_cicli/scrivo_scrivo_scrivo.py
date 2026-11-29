@@ -1,5 +1,8 @@
 '''
-Scrivere un programma ScrivoScrivoScrivo che chiede all’utente di inserire un numero maggiore o uguale a zero e stampa il messaggio “sto ciclando” un numero di volte pari al numero inserito dall’utente. Se il valore inserito dall’utente e negativo il programma stampa un messaggio di errore.
+Scrivere un programma ScrivoScrivoScrivo che chiede all’utente di inserire un
+numero maggiore o uguale a zero e stampa il messaggio “sto ciclando” un numero
+di volte pari al numero inserito dall’utente. Se il valore inserito dall’utente
+e negativo il programma stampa un messaggio di errore.
 
 PROGETTO
 
@@ -28,7 +31,3 @@ if numero_cicli < 0:
 else:
     for i in range(0, numero_cicli):
         print(f"{i} Sto ciclando")
-
-
-
-

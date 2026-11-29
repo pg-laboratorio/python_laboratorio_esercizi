@@ -2,11 +2,21 @@
 SISTEMA DI VALIDAZIONE REGISTRAZIONE
 Autore: @nickname
 
-Composizione di funzioni, ovvero l'utilizzo di funzioni più piccole e specializzate all'interno di una funzione principale per risolvere un problema più complesso.
+Composizione di funzioni, ovvero l'utilizzo di funzioni più piccole e
+specializzate all'interno di una funzione principale per risolvere un problema
+più complesso.
 
-Isolamento delle responsabilità: Ogni funzione fa una sola cosa e la fa bene (valida_username controlla solo la lunghezza, valida_password cerca solo il numero). Questo rende il codice facile da leggere e da modificare in futuro (ad esempio, se la lunghezza minima dell'username dovesse passare a 8 caratteri, basterà modificare solo la prima funzione).
-Il Return Precoce nel ciclo: Nella funzione valida_password, l'istruzione return True interrompe immediatamente sia il ciclo for sia l'intera funzione non appena viene trovata la prima cifra numerica. Non è necessario scorrere tutta la password se il requisito è già stato soddisfatto.
+Isolamento delle responsabilità: Ogni funzione fa una sola cosa e la fa bene
+(valida_username controlla solo la lunghezza, valida_password cerca solo il
+numero). Questo rende il codice facile da leggere e da modificare in futuro (ad
+esempio, se la lunghezza minima dell'username dovesse passare a 8 caratteri,
+basterà modificare solo la prima funzione).
+Il Return Precoce nel ciclo: Nella funzione valida_password, l'istruzione
+return True interrompe immediatamente sia il ciclo for sia l'intera funzione
+non appena viene trovata la prima cifra numerica. Non è necessario scorrere
+tutta la password se il requisito è già stato soddisfatto.
 """
+
 
 def valida_username(username):
     """
@@ -27,7 +37,8 @@ def valida_password(password):
     """
     for carattere in password:
         if carattere.isdigit():
-            return True  # Interrompe il ciclo e restituisce True appena trova un numero
+            # Interrompe il ciclo e restituisce True appena trova un numero
+            return True
     return False  # Se il ciclo finisce senza trovare numeri, restituisce False
 
 

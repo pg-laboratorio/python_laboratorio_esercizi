@@ -96,7 +96,7 @@ def app_to_do_list():
         if scelta == "1":
             mostra_lista(miei_impegni)
 
-        elif choix := scelta == "2":
+        elif scelta == "2":
             nuovo = input("Cosa devi fare di nuovo? ")
             if nuovo.strip() != "":
                 aggiungi_impegno(miei_impegni, nuovo)
@@ -107,7 +107,8 @@ def app_to_do_list():
             if len(miei_impegni) == 0:
                 print(" La lista è già vuota, non c'è nulla da completare.")
             else:
-                da_rimuovere = input("Scrivi l'esatto nome dell'impegno completato: ")
+                da_rimuovere = input(
+                    "Scrivi l'esatto nome dell'impegno completato: ")
                 completa_impegno(miei_impegni, da_rimuovere)
 
         elif scelta == "4":
@@ -118,7 +119,6 @@ def app_to_do_list():
             print(" Scelta non valida! Inserisci un numero da 1 a 4.")
 
 
-
 # AVVIO DEL PROGRAMMA
 if __name__ == "__main__":
     app_to_do_list()
@@ -127,6 +127,10 @@ if __name__ == "__main__":
 """
 Nota:
 quasi tutte queste funzioni hanno Returns: None.
-Questo succede perché in Python le funzioni che servono solo a stampare qualcosa (come mostra_menu) o che modificano un oggetto mutabile esistente (come le liste in aggiungi_impegno) non hanno bisogno di usare la parola chiave return per rispedire un dato indietro. Python, di default, assegna loro come ritorno il valore speciale None.
+Questo succede perché in Python le funzioni che servono solo a stampare
+qualcosa (come mostra_menu) o che modificano un oggetto mutabile esistente
+(come le liste in aggiungi_impegno) non hanno bisogno di usare la parola chiave
+return per rispedire un dato indietro. Python, di default, assegna loro come
+ritorno il valore speciale None.
 
 """
