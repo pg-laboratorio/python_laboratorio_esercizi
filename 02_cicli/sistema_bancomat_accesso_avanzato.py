@@ -1,43 +1,24 @@
 '''
-In questa versione avanzata, lo sportello permette di effettuare operazioni
-multiple senza dover reinserire il PIN ogni volta. Dopo aver superato la fase
-di login (sempre con il limite dei 3 tentativi), l'utente entra in una fase
-operativa continua. Qui può inserire diversi importi da prelevare uno dopo
-l'altro. Il ciclo di prelievo si interrompe solo quando l'utente digita il
-valore 0, segnalando la volontà di uscire. Il programma deve essere in grado di
-"tenere il conto" di tutto il denaro erogato durante la sessione tramite un
-accumulatore. Al termine, il sistema deve generare un riepilogo finale che
-mostri la somma totale prelevata e quanto denaro è rimasto effettivamente sul
-conto corrente.
+In questa versione avanzata, lo sportello permette di effettuare operazioni multiple senza dover reinserire il PIN ogni volta. Dopo aver superato la fase di login (sempre con il limite dei 3 tentativi), l'utente entra in una fase operativa continua. Qui può inserire diversi importi da prelevare uno dopo l'altro. Il ciclo di prelievo si interrompe solo quando l'utente digita il valore 0, segnalando la volontà di uscire. Il programma deve essere in grado di "tenere il conto" di tutto il denaro erogato durante la sessione tramite un accumulatore. Al termine, il sistema deve generare un riepilogo finale che mostri la somma totale prelevata e quanto denaro è rimasto effettivamente sul conto corrente.
 
-Nota Tecnica: Per questa sfida non puoi usare liste o strutture dati complesse;
-devi gestire tutto il flusso esclusivamente con variabili numeriche e cicli
-nidificati.
+Nota Tecnica: Per questa sfida non puoi usare liste o strutture dati complesse; devi gestire tutto il flusso esclusivamente con variabili numeriche e cicli nidificati.
 
 
 
 ------------
 
 Problema:
-Si desidera creare un simulatore di sportello bancario avanzato che permetta a
-un utente, dopo essersi autenticato con successo, di effettuare più operazioni
-di prelievo in una singola sessione. Il sistema deve calcolare quanto denaro
-viene erogato in totale prima di chiudere la sessione.
+Si desidera creare un simulatore di sportello bancario avanzato che permetta a un utente, dopo essersi autenticato con successo, di effettuare più operazioni di prelievo in una singola sessione. Il sistema deve calcolare quanto denaro viene erogato in totale prima di chiudere la sessione.
 Dati in ingresso:
 PIN numerico per l'autenticazione (max 3 tentativi).
 Una serie di importi da prelevare inseriti uno dopo l'altro.
 Il valore 0 per indicare la volontà di terminare la sessione.
 Dati in uscita:
 Conferma per ogni singolo prelievo effettuato con successo.
-Riepilogo finale al termine della sessione che mostri il Totale prelevato
-complessivamente e il Saldo finale rimasto sul conto.
-Specifiche tecniche:Gestire la fase di login iniziale (max 3 tentativi).Se
-l'accesso è autorizzato, avviare un secondo ciclo per gestire i prelievi
-ripetuti.Utilizzare una variabile "accumulatore" per sommare tutti i prelievi
-validi effettuati durante la sessione.
+Riepilogo finale al termine della sessione che mostri il Totale prelevato complessivamente e il Saldo finale rimasto sul conto.
+Specifiche tecniche:Gestire la fase di login iniziale (max 3 tentativi).Se l'accesso è autorizzato, avviare un secondo ciclo per gestire i prelievi ripetuti.Utilizzare una variabile "accumulatore" per sommare tutti i prelievi validi effettuati durante la sessione.
 
-Nota bene: Non è consentito l'uso di liste; tutta la gestione deve avvenire
-tramite variabili numeriche e cicli.
+Nota bene: Non è consentito l'uso di liste; tutta la gestione deve avvenire tramite variabili numeriche e cicli.
 
 '''
 # --- CONFIGURAZIONE E STATO INIZIALE ---
@@ -66,8 +47,7 @@ if pin == pin_segreto:
     # Ciclo infinito per permettere prelievi multipli
     while True:
         print(f"Saldo attuale: {saldo}€")
-        richiesta = float(
-            input("Importo da prelevare (Inserisci 0 per terminare): "))
+        richiesta = float(input("Importo da prelevare (Inserisci 0 per terminare): "))
 
         # Condizione di uscita dal ciclo operativo
         if richiesta == 0:

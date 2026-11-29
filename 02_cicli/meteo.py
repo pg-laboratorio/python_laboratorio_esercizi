@@ -9,8 +9,7 @@ Scrivi un programma che:
 3. Riporti qual è stata la precipitazione massima e quale la minima.
 
 DATI INPUT:
-- pioggia (float): valore in millimetri inserito dall'utente a ogni ciclo
-  (viene sovrascritto).
+- pioggia (float): valore in millimetri inserito dall'utente a ogni ciclo (viene sovrascritto).
 
 DATI OUTPUT:
 - media (float): media aritmetica calcolata alla fine del ciclo.
@@ -18,17 +17,14 @@ DATI OUTPUT:
 - minima (float): il valore più basso registrato durante i confronti.
 
 PASSAGGI RISOLUTIVI:
-1. Inizializzazione: Si azzera la variabile per la somma totale e si impostano
-a None
+1. Inizializzazione: Si azzera la variabile per la somma totale e si impostano a None
    le variabili 'massima' e 'minima'.
 2. Ciclo di lettura (7 iterazioni): Viene chiesto l'input per ogni giorno.
    - Il valore viene sommato a 'somma_totale'.
    - Se è il giorno 1, il valore diventa sia il massimo che il minimo iniziale.
-   - Nei giorni successivi (da 2 a 7), il valore viene confrontato con
-     'massima' e 'minima'
+   - Nei giorni successivi (da 2 a 7), il valore viene confrontato con 'massima' e 'minima'
      correnti per aggiornarli se necessario.
-3. Calcolo della Media: Finita la raccolta dati, si divide la 'somma_totale'
-per 7.
+3. Calcolo della Media: Finita la raccolta dati, si divide la 'somma_totale' per 7.
 4. Visualizzazione: Si stampano a video i risultati finali.
 """
 
@@ -39,8 +35,7 @@ minima = None
 
 # 2. Ciclo di 7 giorni per raccolta e confronto dati in tempo reale
 for i in range(1, 8):
-    pioggia = float(input(
-        f"Inserisci la precipitazione del giorno {i} (in mm): "))
+    pioggia = float(input(f"Inserisci la precipitazione del giorno {i} (in mm): "))
 
     # Accumulo per la media
     somma_totale += pioggia
